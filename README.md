@@ -1,0 +1,1 @@
+# BGP201-250408038-DovizKuruUygulamasi
