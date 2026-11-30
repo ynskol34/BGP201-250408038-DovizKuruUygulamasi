@@ -1,4 +1,4 @@
-/
+/* yıldız ekleyerek kod satırları(2 den 4 e kadar olan yerler) yorum satırlarına dönüştürülüp hata düzeltilmiştir.
  * Uygulama genelinde kullanılan ana renk paleti.
  * Markalama, yüzey, metin, sınır ve durum renklerini içerir.
  */
